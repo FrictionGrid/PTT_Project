@@ -1,0 +1,45 @@
+<?php
+return [
+    'home'        => 'Home',
+    'about_us'    => 'About Us',
+    'services'    => 'Services',
+    'procurement' => 'Procurement',
+    'contact'     => 'Contact',
+    'size_text'   => 'Size text',
+    'welcome to'   => 'welcome to',
+    'Our services'   => 'Our services',
+    'about PE LNG'   => 'about PE LNG',
+    'The use of liquefied natural gas (LNG) Energy companies will require different operational investments.'
+    => 'The use of liquefied natural gas (LNG) Energy companies will require different operational investments.',
+    'which will have to depend on each other The main stages of the LNG value chain exclude pipeline operations.What is LNG?'
+    => 'which will have to depend on each other The main stages of the LNG value chain exclude pipeline operations.What is LNG?',
+    'What is LNG?'   => 'What is LNG?',
+    'Most of the constituents of liquefied natural gas.'   => 'Most of the constituents of liquefied natural gas.',
+    'LNG Identity'   => 'LNG Identity',
+    'Liquefied natural gas (LNG) is an environmentally friendly fuel.'   => 'Liquefied natural gas (LNG) is an environmentally friendly fuel.',
+    'Benefits of LNG'   => 'Benefits of LNG',
+    'Liquefied natural gas (LNG) is a fuel in various processes.'   => 'Liquefied natural gas (LNG) is a fuel in various processes.',
+    'PE LNG, an international liquefied natural gas receiving and distribution station service provider ready to join in building energy security for the country'
+    => 'PE LNG, an international liquefied natural gas receiving and distribution station service provider ready to join in building energy security for the country',
+    'Service Request Documents and TPA Code'   => 'Service Request Documents and TPA Code',
+    'Service Capability'   => 'Service Capability',
+    'Service Fees'   => 'Service Fees',
+    'Service Request Information'   => 'Service Request Information',
+    'Procurement Anouncement '   => 'Procurement Anouncement ',
+    'Business Opportunities PE LNG'   => 'Business Opportunities PE LNG',
+    'is open for you to develop and expand your business.'   => 'is open for you to develop and expand your business.',
+    'more detail'   => 'more detail',
+    'Latest Update'   => 'Latest Update',
+    'News & Activities'   => 'News & Activities',
+    'view all'   => 'view all',
+    'IF YOU HAVE ANY QUERIES OR REQUIRE MORE INFO, PLEASE CONTACT US.'   => 'IF YOU HAVE ANY QUERIES OR REQUIRE MORE INFO, PLEASE CONTACT US.',
+    'contract us'   => 'contract us',
+    'Operational Information and Operation Progress'   => 'Operational Information and Operation Progress',
+    'News '   => 'News & Activities',
+    'Whistleblowing'   => 'ติดต่อพวกเรา',
+    'Get in Touch'   => 'Get in Touch',
+    'read more'   => 'read more',
+    'Links'   => 'Links',
+    
+    
+];
