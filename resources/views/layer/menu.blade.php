@@ -13,7 +13,7 @@
                     </div>
                 </div>
                 @php
-                   $locale = app()->getLocale();
+                    $locale = app()->getLocale();
                     $Branch = \App\Models\contact::take(2)->get();
                     $first = $Branch[0];
                     $last = $Branch[1];
@@ -38,13 +38,14 @@
                         $detail2 = null;
                     }
                     $phoneone = $first->phone;
-         $phonetwo = $last->phone;
+                    $phonetwo = $last->phone;
 
                 @endphp
 
                 <div class="col-12 col-md-8 text-end">
-                    <div class="top-tel"><img src="images/icon-tel-white.svg" alt=""> {{ $detail2 }} :{{ $phonetwo}}
-                        <span>|</span> {{ $detail1 }} : {{ $phoneone}}
+                    <div class="top-tel"><img src="images/icon-tel-white.svg" alt=""> {{ $detail2 }}
+                        :{{ $phonetwo }}
+                        <span>|</span> {{ $detail1 }} : {{ $phoneone }}
                     </div>
                 </div>
             </div>
@@ -83,10 +84,9 @@
                                         <div class="col-12 col-lg-4">
                                             <ul>
                                                 <li><a href="company">Company Profile</a></li>
-                                                <li><a href="board-directors.php">Board of Directors</a></li>
-                                                <li><a href="about-lng.php">About LNG</a></li>
-                                                <li><a href="LNG-Identity.php">LNG Identity</a></li>
-                                                <li><a href="benenfit-LNG.php">Benenfit LNG</a></li>
+                                                <li><a href="boardd">Board of Directors</a></li>
+                                                <li><a href="AboutAbout">About LNG</a></li>
+                                                <li><a href="Aboutbenefit">Benenfit LNG</a></li>
                                             </ul>
                                         </div>
                                         <div class="col-12 col-lg-4">
@@ -190,9 +190,9 @@
                     <ul>
                         <li class="selected"><a
                                 href="{{ route('set-locale', ['lang' => 'th', 'back' => url()->current()]) }}">
-                                <img src="/images/flag-th.svg">TH</li>
+                                <img src="/images/flag-th.svg">TH</a></li>
                         <li><a href="{{ route('set-locale', ['lang' => 'en', 'back' => url()->current()]) }}">
-                                <img src="/images/flag-en.svg">EN</li>
+                                <img src="/images/flag-en.svg">EN</a></li>
                     </ul>
 
                 </div>

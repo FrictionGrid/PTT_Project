@@ -8,31 +8,27 @@
 <body>
     @include('Layer.menu')
 
-    <section class="container-fluid">
-        <section class="row">
-            <div class="col-12 wrap_banner">
-                <div class="owl-bannerslide owl-carousel owl-theme">
+   <section class="container-fluid">
+    <section class="row">
+        <div class="col-12 wrap_banner">
+            <div class="owl-bannerslide owl-carousel owl-theme">
+                @foreach ($picall as $pic)
                     <div class="items">
-                        <img src="{{ $picone }}" alt="">
+                        <img src="{{ $pic }}" alt="">
                     </div>
-                    <div class="items">
-                        <img src="{{ $pictwo }}" alt="">
-                    </div>
-                    <div class="items">
-                        <img src="{{ $picthree }}" alt="">
-                    </div>
-                    <div class="items">
-                        <img src="{{ $picfour }}" alt="">
-                    </div>
-                </div>
-                <div class="caption-banner">
-                    <hgroup>
-                        <h2>{{ $Textone }}</h2>
-                        <h3>{{ $Texttwo }}</h3>
-                    </hgroup>
-                </div>
+                @endforeach
             </div>
-        </section>
+
+            <div class="caption-banner">
+                <hgroup>
+                    <h2>{{ $Textone }}</h2>
+                    <h2>{{ $Texttwo }}</h2>
+                </hgroup>
+            </div>
+        </div>
+    </section>
+</section>
+
 
         <section class="row">
             <div class="col-12 home-about">
@@ -52,16 +48,16 @@
                                     <a href="company-profile.php"
                                         class="btn-blue btn-default">{{ __('message.about PE LNG') }}<img
                                             src="images/chev-white.svg" alt=""></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-12 col-xl-6 wow fadeInRight photo-homeabout">
-                            <img src="{{ $picfive }}" alt="">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                               </div>
+							</div>
+						</div>
+						<div class="col-12 col-xl-6 wow fadeInRight photo-homeabout">
+							<img src="{{ $picfive }}" alt="">
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
 
         <section class="row">
             <div class="col-12 home-aboutlng">
@@ -70,18 +66,18 @@
                         <div class="col-12 wow fadeInDown">
                             <h2 class="txt-topic">{{ __('message.about PE LNG') }} </h2>
                             <p>
-                                {{ __('message.The use of liquefied natural gas (LNG) Energy companies will require different operational investments.') }}
+                               {{ $Textele }}
                                 <br>
-                                {{ __('message.which will have to depend on each other The main stages of the LNG value chain exclude pipeline operations.What is LNG?') }}
+                              {{ $Texttwel }}
                             </p>
                             <div class="wrap-item-lng">
                                 <a href="about-lng.php" class="home-item-lng">
                                     <figure>
                                         <figcaption>
-                                            <img src="images/icon-lng03.svg" alt="">
+                                            <img src="{{ $piceight }}"  alt="">
                                             <div>
-                                                <h3>{{ __('message.What is LNG?') }} </h3>
-                                                <p>{{ __('message.Most of the constituents of liquefied natural gas.') }}
+                                                <h3>{{$TopicEight}}</h3>
+                                                <p>{{$TextEight}}
                                                 </p>
                                             </div>
                                         </figcaption>
@@ -90,10 +86,10 @@
                                 <a href="LNG-Identity.php" class="home-item-lng">
                                     <figure>
                                         <figcaption>
-                                            <img src="images/icon-lng01.svg" alt="">
+                                            <img src="{{ $picnine }}"  alt="">
                                             <div>
-                                                <h3>{{ __('message.LNG Identity') }} </h3>
-                                                <p>{{ __('message.Liquefied natural gas (LNG) is an environmentally friendly fuel.') }}
+                                                <h3>{{ $TopicNine}}</h3>
+                                                <p>{{ $TextNine}}
                                                 </p>
                                             </div>
                                         </figcaption>
@@ -102,10 +98,10 @@
                                 <a href="benenfit-LNG.php" class="home-item-lng">
                                     <figure>
                                         <figcaption>
-                                            <img src="images/icon-lng02.svg" alt="">
+                                            <img src="{{ $picten }}"  alt="">
                                             <div>
-                                                <h3>{{ __('message.Benefits of LNG') }} </h3>
-                                                <p>{{ __('message.Liquefied natural gas (LNG) is a fuel in various processes.') }}
+                                                <h3>{{ $TopicTen}}</h3>
+                                                <p>{{ $TextTen}}
                                                 </p>
                                             </div>
                                         </figcaption>
@@ -121,12 +117,12 @@
         <section class="container">
             <div class="row home-service">
                 <div class="col-12 col-md-6 wow fadeInLeft">
-                    <div class="photo-service"><img src="images/photo-service-home.jpg" alt=""></div>
+                    <div class="photo-service"><img src="{{ $picsix }}" alt=""></div>
                 </div>
                 <div class="col-12 col-md-6 wow fadeInRight">
                     <h2 class="txt-topic">{{ __('message.Our services') }}</h2>
                     <p>
-                        {{ __('message.PE LNG, an international liquefied natural gas receiving and distribution station service provider ready to join in building energy security for the country') }}
+                        {{ $Textfive }}
                     </p>
                     <div class="home-service-link">
                         <a href="services-TPAcode.php">{{ __('message.Service Request Documents and TPA Code') }}</a>
@@ -143,8 +139,8 @@
             <div class="row home-procurement wow fadeInDown">
                 <div class="col-12 col-lg-6 wow fadeInRight">
                     <h2 class="txt-topic">{{ __('message.Procurement Anouncement ') }}</h2>
-                    <h3>{{ __('message.Business Opportunities PE LNG') }}</h3>
-                    <p>{{ __('message.is open for you to develop and expand your business.') }}</p>
+                    <h3>{{ $Textsix }}</h3>
+                    <p>{{ $Textseven }}</p>
                     <a href="procurement.php" class="btn-blue btn-default">{{ __('message.more detail') }} <img
                             src="images/chev-white.svg" alt=""></a>
                 </div>

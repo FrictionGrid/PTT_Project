@@ -36,10 +36,13 @@ return [
     'contract us'   => 'ติดต่อพวกเรา',
     'Operational Information and Operation Progress'   => 'ข้อมูลการดำเนินงานและความคืบหน้าการดำเนินงาน',
     'News '   => 'ข่าวสารและกิจกรรม',
-    'Whistleblowing'   => 'ติดต่อพวกเรา',
+    'Whistleblowing'   => 'การเเจ้งเบาะเเส',
     'Get in Touch'   => 'ติดต่อพวกเรา',
     'read more'   => 'อ่านเพิ่มเติม',
     'Links'   => 'ลิงค์',
     'Company Profile'   => 'ข้อมูลบริษัท',
-    
+     'Organizational structure diagram'   => 'แผนผังโครงสร้างองค์กร',
+     'Board of Directors'   => 'คณะกรรมการบริษัท',
+      'About LNG'   => 'เกี่ยวกับ LNG',
+    'Benefit of LNG'   => 'ประโยชน์ของ LNG',
 ];

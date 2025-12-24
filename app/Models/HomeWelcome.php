@@ -8,10 +8,10 @@ class HomeWelcome extends Model
 {
     protected $table = 'home_welcomes';
     protected $fillable = [
-        'headline',
-        'image1',
-        'image2',
-        'image3',
-        'image4',
+        'topic_TH',
+        'topic_EN',
+        'text_TH',
+        'text_EN',
+        'image',
     ];
 }

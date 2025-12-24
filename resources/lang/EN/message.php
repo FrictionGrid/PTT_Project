@@ -33,13 +33,16 @@ return [
     'News & Activities'   => 'News & Activities',
     'view all'   => 'view all',
     'IF YOU HAVE ANY QUERIES OR REQUIRE MORE INFO, PLEASE CONTACT US.'   => 'IF YOU HAVE ANY QUERIES OR REQUIRE MORE INFO, PLEASE CONTACT US.',
-    'contract us'   => 'contract us',
+    'contract us'   => 'contact us',
     'Operational Information and Operation Progress'   => 'Operational Information and Operation Progress',
     'News '   => 'News & Activities',
-    'Whistleblowing'   => 'ติดต่อพวกเรา',
+    'Whistleblowing'   => 'Whistleblowing',
     'Get in Touch'   => 'Get in Touch',
     'read more'   => 'read more',
     'Links'   => 'Links',
-    
-    
+    'Company Profile'   => 'Company Profile',
+    'Organizational structure diagram'   => 'Organizational structure diagram',
+    'Board of Directors'   => 'Board of Directors',
+    'About LNG'   => 'About LNG',
+     'Benefit of LNG'   => 'Benefit of LNG',
 ];
